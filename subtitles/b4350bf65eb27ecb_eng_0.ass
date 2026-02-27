@@ -1,0 +1,230 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.03,0:00:10.04,Default,,0,0,0,,And behind\Nthis impenetrable glass
+Dialogue: 0,0:00:10.04,0:00:15.04,Default,,0,0,0,,is the recently discovered\Nand only known existing copy
+Dialogue: 0,0:00:15.04,0:00:19.04,Default,,0,0,0,,of the Arkamada book of spells.
+Dialogue: 0,0:00:19.04,0:00:25.03,Default,,0,0,0,,[together] It contains\Nancient witchcraft and rituals\Nfrom the late 1600s.
+Dialogue: 0,0:00:25.03,0:00:29.02,Default,,0,0,0,,Maybe you should work here,\Ndear.
+Dialogue: 0,0:00:29.02,0:00:30.04,Default,,0,0,0,,Don't let mummy-face\Nget to you.
+Dialogue: 0,0:00:30.04,0:00:35.03,Default,,0,0,0,,She's probably\Nolder than that spell book.
+Dialogue: 0,0:00:35.03,0:00:37.02,Default,,0,0,0,,Ha ha ha.\N[rumbling]
+Dialogue: 0,0:00:37.03,0:00:39.04,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:00:43.03,0:00:44.03,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:00:44.03,0:00:48.03,Default,,0,0,0,,Ah, something tells me\Nthis isn't on the tour.
+Dialogue: 0,0:00:55.04,0:00:57.04,Default,,0,0,0,,The Arkamada book of spells.
+Dialogue: 0,0:00:57.04,0:01:01.03,Default,,0,0,0,,All of its power\Nshall soon be mine.
+Dialogue: 0,0:01:01.03,0:01:03.03,Default,,0,0,0,,Fah-me-doof!
+Dialogue: 0,0:01:07.04,0:01:12.01,Default,,0,0,0,,Now might be a good time\Nto go... hero--oh!
+Dialogue: 0,0:01:12.02,0:01:14.02,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:01:23.04,0:01:27.03,Default,,0,0,0,,♪ It started when an alien\Ndevice did what it did ♪
+Dialogue: 0,0:01:27.03,0:01:31.02,Default,,0,0,0,,♪ And stuck itself upon his\Nwrist with secrets that it hid ♪
+Dialogue: 0,0:01:31.02,0:01:34.02,Default,,0,0,0,,♪ Now he's got super powers\NHe's no ordinary kid ♪
+Dialogue: 0,0:01:34.02,0:01:35.02,Default,,0,0,0,,♪ He's Ben 10 ♪
+Dialogue: 0,0:01:35.02,0:01:37.03,Default,,0,0,0,,♪ Ben 10 ♪\N♪ Ben 10 ♪
+Dialogue: 0,0:01:37.03,0:01:41.02,Default,,0,0,0,,♪ So if you see him you might\Nbe in for a big surprise ♪
+Dialogue: 0,0:01:41.03,0:01:44.04,Default,,0,0,0,,♪ He'll turn into an alien\Nbefore your very eyes ♪
+Dialogue: 0,0:01:44.04,0:01:46.03,Default,,0,0,0,,♪ He's funny, freaky,\Nfast and strong ♪
+Dialogue: 0,0:01:46.03,0:01:49.04,Default,,0,0,0,,♪ He's every shape and size\NHe's Ben 10 ♪
+Dialogue: 0,0:01:49.04,0:01:51.04,Default,,0,0,0,,♪ Ben 10 ♪
+Dialogue: 0,0:01:51.03,0:01:55.02,Default,,0,0,0,,♪ All new powers\Nhe's on the case ♪
+Dialogue: 0,0:01:55.03,0:01:58.04,Default,,0,0,0,,♪ Fighting all evil\Nfrom earth or space ♪
+Dialogue: 0,0:01:58.04,0:02:02.03,Default,,0,0,0,,♪ He'll never stop\Ntill it's OK ♪
+Dialogue: 0,0:02:02.04,0:02:05.04,Default,,0,0,0,,♪ 'Cause he's the baddest kid\Nto ever save the day ♪
+Dialogue: 0,0:02:05.04,0:02:07.03,Default,,0,0,0,,♪ Ben 10 ♪
+Dialogue: 0,0:02:07.03,0:02:09.04,Default,,0,0,0,,♪ Ben 10 ♪
+Dialogue: 0,0:02:13.03,0:02:15.03,Default,,0,0,0,,♪ 10, 10, 10 ♪
+Dialogue: 0,0:02:21.04,0:02:23.03,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:02:33.04,0:02:35.02,Default,,0,0,0,,Everyone out.
+Dialogue: 0,0:02:35.02,0:02:36.03,Default,,0,0,0,,Ben, be careful.
+Dialogue: 0,0:02:36.03,0:02:38.03,Default,,0,0,0,,You don't know what tricks\Nhe's got up his sleeve.
+Dialogue: 0,0:02:38.03,0:02:41.03,Default,,0,0,0,,Dude, you want a book,\Ntry the library.
+Dialogue: 0,0:02:45.04,0:02:49.02,Default,,0,0,0,,Bethi-mordor-natta!
+Dialogue: 0,0:03:08.02,0:03:10.03,Default,,0,0,0,,Ah!
+Dialogue: 0,0:03:10.03,0:03:12.03,Default,,0,0,0,,Guess we got his attention.
+Dialogue: 0,0:03:12.03,0:03:15.04,Default,,0,0,0,,Kind of wish we hadn't.
+Dialogue: 0,0:03:36.03,0:03:38.01,Default,,0,0,0,,Nice job.
+Dialogue: 0,0:03:38.02,0:03:42.04,Default,,0,0,0,,Just doing what I need\Nto do and keeping it low-key.
+Dialogue: 0,0:03:47.04,0:03:50.02,Default,,0,0,0,,Who's your hero?
+Dialogue: 0,0:04:01.03,0:04:03.04,Default,,0,0,0,,All I'm saying is that you\Ndidn't exactly stop that creep
+Dialogue: 0,0:04:03.04,0:04:06.02,Default,,0,0,0,,all by yourself today, OK?
+Dialogue: 0,0:04:06.02,0:04:10.02,Default,,0,0,0,,I helped save your sorry butt,\Nbut does anybody notice me?
+Dialogue: 0,0:04:10.02,0:04:13.04,Default,,0,0,0,,Hey, being a hero\Nis not about getting attention.
+Dialogue: 0,0:04:13.04,0:04:15.04,Default,,0,0,0,,"Who's your hero?"
+Dialogue: 0,0:04:16.01,0:04:18.01,Default,,0,0,0,,Uh, hello?
+Dialogue: 0,0:04:18.02,0:04:19.03,Default,,0,0,0,,I noticed you, Gwen.
+Dialogue: 0,0:04:19.03,0:04:21.04,Default,,0,0,0,,We're related,\Nso that doesn't count.
+Dialogue: 0,0:04:21.03,0:04:24.02,Default,,0,0,0,,Hey, no offense, but you\Nthrew a trash can at the guy.
+Dialogue: 0,0:04:24.02,0:04:28.02,Default,,0,0,0,,That doesn't exactly\Nmake you a hero, unlike me.
+Dialogue: 0,0:04:28.03,0:04:30.04,Default,,0,0,0,,Wake up. The only reason\Nyou're a big hero
+Dialogue: 0,0:04:31.01,0:04:33.01,Default,,0,0,0,,is because of that watch.
+Dialogue: 0,0:04:33.02,0:04:35.03,Default,,0,0,0,,If I found it instead of you,\NI'd be getting
+Dialogue: 0,0:04:35.03,0:04:38.03,Default,,0,0,0,,all the attention and\Nall the cool souvenirs.
+Dialogue: 0,0:04:42.03,0:04:45.02,Default,,0,0,0,,All right, here, take it.
+Dialogue: 0,0:04:45.02,0:04:46.02,Default,,0,0,0,,Really?
+Dialogue: 0,0:04:46.02,0:04:50.01,Default,,0,0,0,,Yeah, I got tons\Nof other stuff.
+Dialogue: 0,0:04:50.02,0:04:54.02,Default,,0,0,0,,Gwen, don't you have something\Nyou want to say to Ben?
+Dialogue: 0,0:04:54.02,0:04:58.03,Default,,0,0,0,,You know this doesn't change\Nthe fact that you're just plain\Nlucky, but thanks.
+Dialogue: 0,0:04:58.03,0:05:01.02,Default,,0,0,0,,You're welcome.
+Dialogue: 0,0:05:07.03,0:05:11.02,Default,,0,0,0,,My destiny\Nshall be fulfilled.
+Dialogue: 0,0:05:11.02,0:05:12.03,Default,,0,0,0,,[loud explosion]
+Dialogue: 0,0:05:12.04,0:05:15.03,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:05:26.02,0:05:29.03,Default,,0,0,0,,I've been counting.\NYou've had 11 crawfish to my 9.
+Dialogue: 0,0:05:29.03,0:05:33.03,Default,,0,0,0,,Sounds like it's time\Nto make it an even dozen.
+Dialogue: 0,0:05:33.03,0:05:36.04,Default,,0,0,0,,I don't think so.
+Dialogue: 0,0:05:36.04,0:05:38.03,Default,,0,0,0,,Yowch!
+Dialogue: 0,0:05:56.02,0:06:01.01,Default,,0,0,0,,OK, now I'm full.
+Dialogue: 0,0:06:01.02,0:06:03.03,Default,,0,0,0,,But they're not--uhh!
+Dialogue: 0,0:06:03.03,0:06:06.02,Default,,0,0,0,,Ha ha ha.\NHa ha ha.
+Dialogue: 0,0:06:14.03,0:06:16.03,Default,,0,0,0,,[loud crashing]
+Dialogue: 0,0:06:22.03,0:06:25.02,Default,,0,0,0,,The Arkamada book of spells.
+Dialogue: 0,0:06:25.02,0:06:28.04,Default,,0,0,0,,They locked it in the vault.
+Dialogue: 0,0:06:31.04,0:06:34.04,Default,,0,0,0,,Addah...\Navivi-mona-ratah!
+Dialogue: 0,0:06:36.04,0:06:41.02,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:06:41.02,0:06:45.04,Default,,0,0,0,,Yes, soon my power\Nwill know no limits.
+Dialogue: 0,0:06:49.03,0:06:51.02,Default,,0,0,0,,One charm is missing.
+Dialogue: 0,0:06:51.03,0:06:55.03,Default,,0,0,0,,Of course--the battle\Nwith that speed creature.
+Dialogue: 0,0:06:58.04,0:07:00.04,Default,,0,0,0,,Heh, you know,\Nin all my travels,
+Dialogue: 0,0:07:01.02,0:07:07.03,Default,,0,0,0,,I never actually saw\Na crawfish climb in someone's\Nnostril until today.
+Dialogue: 0,0:07:07.02,0:07:10.03,Default,,0,0,0,,Ha ha ha. Glad I could\Nmake your day, Grandpa.
+Dialogue: 0,0:07:10.03,0:07:13.01,Default,,0,0,0,,By the way,\Nthanks again for the charm.
+Dialogue: 0,0:07:13.02,0:07:17.02,Default,,0,0,0,,I feel like I should\Nget you something in return.
+Dialogue: 0,0:07:17.02,0:07:18.04,Default,,0,0,0,,One, please.
+Dialogue: 0,0:07:18.04,0:07:22.03,Default,,0,0,0,,Help, they stole my purse.
+Dialogue: 0,0:07:22.03,0:07:25.02,Default,,0,0,0,,That's far enough.
+Dialogue: 0,0:07:27.02,0:07:30.03,Default,,0,0,0,,Yeah, who's gonna make us?\NYou, Pops?
+Dialogue: 0,0:07:30.03,0:07:35.03,Default,,0,0,0,,Actually, him and his close\Npersonal friend Diamondhead.
+Dialogue: 0,0:07:35.04,0:07:37.04,Default,,0,0,0,,Come on, work.
+Dialogue: 0,0:07:37.03,0:07:43.01,Default,,0,0,0,,Hey, hey, hey.\NThat's a nice necklace\Nyou got there, little girl.
+Dialogue: 0,0:07:46.02,0:07:50.01,Default,,0,0,0,,Oh, this is not\Nmy lucky day.
+Dialogue: 0,0:08:02.03,0:08:05.02,Default,,0,0,0,,Let me take care of them.\NHey.
+Dialogue: 0,0:08:34.03,0:08:36.04,Default,,0,0,0,,Huh. Cool.
+Dialogue: 0,0:08:36.04,0:08:39.02,Default,,0,0,0,,This little girl is a hero,\Nofficer.
+Dialogue: 0,0:08:39.02,0:08:43.03,Default,,0,0,0,,Who, me?\NJust lucky, I guess.
+Dialogue: 0,0:08:50.02,0:08:54.02,Default,,0,0,0,,[snoring]
+Dialogue: 0,0:08:54.02,0:08:55.03,Default,,0,0,0,,Hey, Gwen.
+Dialogue: 0,0:08:55.03,0:08:59.04,Default,,0,0,0,,You got a mega-sized cork\Non you? Gwen?
+Dialogue: 0,0:09:16.04,0:09:20.02,Default,,0,0,0,,Nothing but the bottom\Nof the net again.
+Dialogue: 0,0:09:20.03,0:09:23.04,Default,,0,0,0,,OK, we are definitely\Nnot playing horse.
+Dialogue: 0,0:09:23.04,0:09:24.04,Default,,0,0,0,,Give me the ball.
+Dialogue: 0,0:09:25.02,0:09:27.03,Default,,0,0,0,,Not till you tell me\Nhow you did that.
+Dialogue: 0,0:09:27.03,0:09:30.02,Default,,0,0,0,,What can I say?\NI'm charmed.
+Dialogue: 0,0:09:30.02,0:09:34.01,Default,,0,0,0,,It's like every time it glows,\Neverything just goes my way.
+Dialogue: 0,0:09:34.02,0:09:36.02,Default,,0,0,0,,Nothing like\Na good night's sleep.
+Dialogue: 0,0:09:36.02,0:09:37.04,Default,,0,0,0,,Who wants breakfast?
+Dialogue: 0,0:09:37.04,0:09:41.02,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:09:41.02,0:09:42.04,Default,,0,0,0,,[shouting]
+Dialogue: 0,0:09:47.02,0:09:49.03,Default,,0,0,0,,Time to watch\Na real hero at work.
+Dialogue: 0,0:09:49.04,0:09:53.03,Default,,0,0,0,,Yeah, me.\NI'll be right back.
+Dialogue: 0,0:10:06.01,0:10:07.03,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:10:09.03,0:10:12.03,Default,,0,0,0,,Over here. Somebody.
+Dialogue: 0,0:10:22.03,0:10:24.04,Default,,0,0,0,,Gwen?
+Dialogue: 0,0:10:25.01,0:10:28.03,Default,,0,0,0,,It's Lucky Girl, Grandpa.
+Dialogue: 0,0:10:31.03,0:10:33.02,Default,,0,0,0,,Stay calm.
+Dialogue: 0,0:11:03.02,0:11:06.02,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:11:06.02,0:11:09.04,Default,,0,0,0,,Gwen--I mean,\NLucky Girl, move.
+Dialogue: 0,0:11:28.01,0:11:31.01,Default,,0,0,0,,Slide down the chute.
+Dialogue: 0,0:11:35.02,0:11:37.05,Default,,0,0,0,,How did you pull off\Nthis amazing rescue?
+Dialogue: 0,0:11:38.01,0:11:42.03,Default,,0,0,0,,With style, of course.\NWho's your hero?
+Dialogue: 0,0:11:42.03,0:11:47.02,Default,,0,0,0,,You heard\Nit here first, live.
+Dialogue: 0,0:11:47.03,0:11:52.02,Default,,0,0,0,,An exclusive on-the-scene\Ninterview with our city's\Nvery own--
+Dialogue: 0,0:11:52.02,0:11:54.02,Default,,0,0,0,,Lucky Girl.
+Dialogue: 0,0:11:58.04,0:12:01.02,Default,,0,0,0,,I cross-referenced\Nthe Arkamada book of spells
+Dialogue: 0,0:12:01.02,0:12:06.02,Default,,0,0,0,,with dark magical charms, and\Nlook--it's part of a set called\Nthe Charms of Bazell.
+Dialogue: 0,0:12:06.02,0:12:12.03,Default,,0,0,0,,This charm is luck.\NThere are also charms for fire,\Nlevitation, reincarnation.
+Dialogue: 0,0:12:12.03,0:12:15.03,Default,,0,0,0,,Whoa, those are the charms\NMr. Freak at the museum wore
+Dialogue: 0,0:12:15.03,0:12:17.03,Default,,0,0,0,,when XLR8 kicked his butt.
+Dialogue: 0,0:12:17.04,0:12:20.03,Default,,0,0,0,,That's why he wanted\Nthe book of spells.
+Dialogue: 0,0:12:20.02,0:12:23.01,Default,,0,0,0,,But it says all the charms\Nof Bazell must be used
+Dialogue: 0,0:12:23.02,0:12:25.03,Default,,0,0,0,,for the spells to be\Nat their full power.
+Dialogue: 0,0:12:25.03,0:12:27.04,Default,,0,0,0,,Oh, well.\NHis loss is my gain.
+Dialogue: 0,0:12:27.04,0:12:29.04,Default,,0,0,0,,I'm afraid more like "was."
+Dialogue: 0,0:12:30.01,0:12:32.03,Default,,0,0,0,,We need to turn that charm\Ninto the museum.
+Dialogue: 0,0:12:32.03,0:12:35.03,Default,,0,0,0,,[together] No fair!\NNot before I try it!
+Dialogue: 0,0:12:35.04,0:12:36.05,Default,,0,0,0,,...use it again.
+Dialogue: 0,0:12:37.02,0:12:39.04,Default,,0,0,0,,The world needs someone\Nwith the power of Lucky Girl.
+Dialogue: 0,0:12:39.04,0:12:42.03,Default,,0,0,0,,News flash--I'm the\Nonly one with powers.
+Dialogue: 0,0:12:42.03,0:12:45.02,Default,,0,0,0,,Well, you can make\Nthat "one" a "two" now.
+Dialogue: 0,0:12:45.03,0:12:48.04,Default,,0,0,0,,All that stuff you did--\Nit's not you.\NIt's that charm.
+Dialogue: 0,0:12:48.03,0:12:51.02,Default,,0,0,0,,It's not you, either.\NIt's that watch.
+Dialogue: 0,0:12:51.02,0:12:53.04,Default,,0,0,0,,You're just jealous of me.\NAm not.
+Dialogue: 0,0:12:54.01,0:12:56.01,Default,,0,0,0,,Are, too--times 10.
+Dialogue: 0,0:12:56.02,0:12:59.03,Default,,0,0,0,,And in the news of the weird,\Nreports are coming in
+Dialogue: 0,0:12:59.03,0:13:03.02,Default,,0,0,0,,that the city's famed Haunted\NHistory Mansion has come alive,
+Dialogue: 0,0:13:03.02,0:13:05.02,Default,,0,0,0,,trapping dozens\Nof visitors inside.
+Dialogue: 0,0:13:05.03,0:13:08.01,Default,,0,0,0,,[together] grandpa!\NOn it.
+Dialogue: 0,0:13:15.01,0:13:18.02,Default,,0,0,0,,Back off.\NI'll handle this.
+Dialogue: 0,0:13:18.02,0:13:21.04,Default,,0,0,0,,I'm the real hero here.
+Dialogue: 0,0:13:22.02,0:13:25.03,Default,,0,0,0,,[screaming and shouting]
+Dialogue: 0,0:13:34.04,0:13:40.03,Default,,0,0,0,,I knew you couldn't resist,\NLucky Girl. Ha ha ha ha.
+Dialogue: 0,0:13:52.02,0:13:52.04,Default,,0,0,0,,Help!
+Dialogue: 0,0:13:52.04,0:13:53.04,Default,,0,0,0,,I'm afraid of heights.
+Dialogue: 0,0:13:53.04,0:13:55.04,Default,,0,0,0,,The whole thing\Nis gonna crash down.
+Dialogue: 0,0:13:57.04,0:13:59.04,Default,,0,0,0,,Everyone, stay calm.
+Dialogue: 0,0:13:59.04,0:14:02.04,Default,,0,0,0,,Lucky Girl's\Nin the Haunted House.
+Dialogue: 0,0:14:16.03,0:14:18.05,Default,,0,0,0,,You don't need luck\Nwhen you've got skill.
+Dialogue: 0,0:14:24.04,0:14:27.03,Default,,0,0,0,,Uh!\NAhh!
+Dialogue: 0,0:14:28.04,0:14:30.04,Default,,0,0,0,,[ screaming ]
+Dialogue: 0,0:14:37.04,0:14:38.04,Default,,0,0,0,,Uh.
+Dialogue: 0,0:14:38.04,0:14:40.03,Default,,0,0,0,,Oh!
+Dialogue: 0,0:14:41.02,0:14:46.02,Default,,0,0,0,,Aah!\NUgh!
+Dialogue: 0,0:14:56.02,0:14:59.02,Default,,0,0,0,,I've got it.
+Dialogue: 0,0:14:59.02,0:15:02.01,Default,,0,0,0,,But who's got them?
+Dialogue: 0,0:15:12.04,0:15:16.02,Default,,0,0,0,,Everybody, grab hold.
+Dialogue: 0,0:15:18.04,0:15:20.03,Default,,0,0,0,,Aah!
+Dialogue: 0,0:15:25.02,0:15:26.04,Default,,0,0,0,,Ah!
+Dialogue: 0,0:15:35.04,0:15:38.04,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:15:38.04,0:15:44.02,Default,,0,0,0,,Ah!
+Dialogue: 0,0:15:44.02,0:15:46.03,Default,,0,0,0,,Give me my charm.
+Dialogue: 0,0:15:53.02,0:15:55.04,Default,,0,0,0,,[loud crashing]
+Dialogue: 0,0:15:55.04,0:15:58.02,Default,,0,0,0,,You should have said\N"please."
+Dialogue: 0,0:16:13.04,0:16:15.03,Default,,0,0,0,,Oh!
+Dialogue: 0,0:16:18.03,0:16:20.02,Default,,0,0,0,,Which one?
+Dialogue: 0,0:16:34.04,0:16:37.02,Default,,0,0,0,,They must have gone that way.
+Dialogue: 0,0:16:48.02,0:16:52.02,Default,,0,0,0,,[mice squeaking]
+Dialogue: 0,0:16:52.02,0:16:55.02,Default,,0,0,0,,[breathing heavily]
+Dialogue: 0,0:16:58.03,0:17:01.03,Default,,0,0,0,,Eterna...mobilis!
+Dialogue: 0,0:17:02.03,0:17:06.03,Default,,0,0,0,,[gasps]\N[loud crashing]
+Dialogue: 0,0:17:13.03,0:17:15.02,Default,,0,0,0,,Ah!
+Dialogue: 0,0:17:49.04,0:17:51.03,Default,,0,0,0,,Ah!
+Dialogue: 0,0:17:53.02,0:17:54.04,Default,,0,0,0,,No!
+Dialogue: 0,0:18:06.02,0:18:09.03,Default,,0,0,0,,Uh, thanks.\NWhere is he?
+Dialogue: 0,0:18:14.02,0:18:19.03,Default,,0,0,0,,Time to turn this city\Ninto an old memory.
+Dialogue: 0,0:18:19.03,0:18:23.03,Default,,0,0,0,,Rava...bilatis...galametro!
+Dialogue: 0,0:18:31.03,0:18:34.04,Default,,0,0,0,,Citaro-macola!\NAhh!
+Dialogue: 0,0:18:47.01,0:18:48.03,Default,,0,0,0,,Stay back.
+Dialogue: 0,0:18:52.04,0:18:56.02,Default,,0,0,0,,You dare challenge me?
+Dialogue: 0,0:18:57.04,0:19:00.02,Default,,0,0,0,,Darkela-vortium!
+Dialogue: 0,0:19:44.03,0:19:46.04,Default,,0,0,0,,Luck only takes you so far,\NGrandpa.
+Dialogue: 0,0:19:58.04,0:20:04.03,Default,,0,0,0,,Going...\Ngoing... gone!
+Dialogue: 0,0:20:52.03,0:20:55.04,Default,,0,0,0,,Time for the magician\Nto disappear.
+Dialogue: 0,0:21:06.03,0:21:11.04,Default,,0,0,0,,I could fly, shoot out\Nbolts of electricity,\Nbring trees alive.
+Dialogue: 0,0:21:12.01,0:21:13.03,Default,,0,0,0,,I'd be unstoppable.
+Dialogue: 0,0:21:13.04,0:21:17.03,Default,,0,0,0,,Or I guess I could just be me.
+Dialogue: 0,0:21:19.04,0:21:21.03,Default,,0,0,0,,[loud crash]
+Dialogue: 0,0:21:34.04,0:21:38.01,Default,,0,0,0,,You know, you two make\Na pretty impressive team.
+Dialogue: 0,0:21:38.02,0:21:41.03,Default,,0,0,0,,"Made," now that\Nmy power's history.
+Dialogue: 0,0:21:41.02,0:21:44.04,Default,,0,0,0,,Hey, you did the right thing\Ndestroying those charms.
+Dialogue: 0,0:21:44.04,0:21:47.03,Default,,0,0,0,,I guess.
+Dialogue: 0,0:21:47.04,0:21:53.05,Default,,0,0,0,,So, Ben, now that you're back\Nto being the only hero around\Nhere, just one favor?
+Dialogue: 0,0:21:54.01,0:21:55.04,Default,,0,0,0,,What?
+Dialogue: 0,0:21:55.04,0:22:00.03,Default,,0,0,0,,Maybe just admit\NI did a good job.
+Dialogue: 0,0:22:00.03,0:22:02.02,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:22:02.03,0:22:06.02,Default,,0,0,0,,Gwen, you did a good job.\NThere, happy?
+Dialogue: 0,0:22:06.02,0:22:07.03,Default,,0,0,0,,Totally.
+Dialogue: 0,0:22:07.03,0:22:10.04,Default,,0,0,0,,Good, 'cause I'm never\Nsaying it again.
+Dialogue: 0,0:22:11.01,0:22:12.03,Default,,0,0,0,,You don't have to.
+Dialogue: 0,0:22:12.03,0:22:18.03,Default,,0,0,0,,"Gwen, you did a good job.\NGwen, you did a good job."
+Dialogue: 0,0:22:18.03,0:22:20.02,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:22:20.03,0:22:25.04,Default,,0,0,0,,"Gwen, you did a good job.\NGwen, you did a good job."
+Dialogue: 0,0:22:25.04,0:22:27.03,Default,,0,0,0,,Ha ha ha ha.
